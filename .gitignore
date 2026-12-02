@@ -2,14 +2,11 @@
 __pycache__/
 *.py[cod]
 *$py.class
-
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
-
 # Virtual environments
 venv/
 env/
-
 #Local data files
 All-files/
 practice_exercises/
